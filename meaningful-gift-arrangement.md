@@ -1,0 +1,2 @@
+## Definition
+In a [jurisdiction](https://trustoverip.github.io/essiflab/glossary.html#jurisdiction): the specification of a set of rights and duties between legal entities of the jurisdiction that enforces these rights and duties, for the purpose of giving [meaningful gifts](https://trustoverip.github.io/mega/glossary.html#meaningful-gifts) to one or more of these entities.
